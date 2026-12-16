@@ -1,0 +1,57 @@
+{
+  "username": "orzdyq",
+  "displayName": "orzdyq",
+  "host": "github",
+  "avatar": {
+    "path": "assets/avatar.jpg",
+    "gridCols": 36,
+    "gridRows": 36,
+    "bgSaturationMax": 0.18,
+    "bgValueMin": 0.78,
+    "floodFillFromBorder": true,
+    "minCellCoverage": 0.35
+  },
+  "profile": {
+    "os": "",
+    "uptimeStart": "auto",
+    "focus": "CS Student",
+    "contact": "yqd3608@gmail.com",
+    "fallbackLanguages": ["Python", "C++", "TypeScript"]
+  },
+  "buttons": [
+    {
+      "id": "btn-repos",
+      "label": "Repositories",
+      "sublabel": "$ ls ~/repos",
+      "url": "https://github.com/orzdyq?tab=repositories",
+      "accent": "#58a6ff"
+    },
+    {
+      "id": "btn-stars",
+      "label": "Starred",
+      "sublabel": "$ cat ~/.stars",
+      "url": "https://github.com/orzdyq?tab=stars",
+      "accent": "#e3b341"
+    },
+    {
+      "id": "btn-email",
+      "label": "Email",
+      "sublabel": "$ mail orzdyq",
+      "url": "mailto:yqd3608@gmail.com",
+      "accent": "#f778ba"
+    }
+  ],
+  "theme": {
+    "bg": "#0d1117",
+    "panelBg": "#161b22",
+    "border": "#30363d",
+    "text": "#e6edf3",
+    "muted": "#8b949e",
+    "key": "#58a6ff",
+    "accent": "#79c0ff",
+    "promptUser": "#3fb950",
+    "promptPath": "#58a6ff",
+    "heatmap": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
+    "palette": ["#484f58", "#ff7b72", "#3fb950", "#d29922", "#58a6ff", "#bc8cff", "#39c5cf", "#e6edf3"]
+  }
+}
