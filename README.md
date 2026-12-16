@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="dist/neofetch.svg?v=18b01b12" alt="orzdyq neofetch card" width="840" />
+  <img src="dist/neofetch.svg?v=a7b9e7e4" alt="orzdyq neofetch card" width="840" />
 </p>
 
 <p align="center">

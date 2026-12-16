@@ -16,6 +16,7 @@
     "uptimeStart": "auto",
     "focus": "CS Student",
     "contact": "yqd3608@gmail.com",
+    "showRepoStats": false,
     "fallbackLanguages": ["Python", "C++", "TypeScript"]
   },
   "buttons": [

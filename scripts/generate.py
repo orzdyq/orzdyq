@@ -336,12 +336,13 @@ def render_neofetch_svg(
         rows.append(("Focus", str(profile_cfg["focus"])))
     if profile_cfg.get("contact"):
         rows.append(("Contact", str(profile_cfg["contact"])))
-    rows.append(("GitHub", gh_line_1))
+    if profile_cfg.get("showRepoStats", False):
+        rows.append(("GitHub", gh_line_1))
     rows.append(("Activity", gh_line_2))
 
     info_x = 324
-    start_y = 114
-    row_gap = 25
+    start_y = 122
+    row_gap = 28
 
     row_svgs: list[str] = []
     for idx, (label, value) in enumerate(rows):
