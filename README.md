@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="dist/neofetch.svg?v=ed42ac97" alt="orzdyq neofetch card" width="840" />
+  <img src="dist/neofetch.svg?v=6ab401bc" alt="orzdyq neofetch card" width="840" />
 </p>
 
 <p align="center">
@@ -9,5 +9,5 @@
 </p>
 
 <p align="center">
-  <img src="dist/contributions.svg?v=de8ebc42" alt="orzdyq contribution heatmap" width="840" />
+  <img src="dist/contributions.svg?v=56f0c205" alt="orzdyq contribution heatmap" width="840" />
 </p>
